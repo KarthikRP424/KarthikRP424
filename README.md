@@ -67,6 +67,25 @@ An IoT-based safety project focused on monitoring potential drowning situations 
 
 🔗 **Repository:** [JEEVA GANGA](https://github.com/KarthikRP424/ai-multimodal-water-monitoring-jeeva-ganga)
 
+### 💰 ProjectCost AI 2.0 — Intelligent Project Cost Estimation
+
+A software project focused on simplifying project cost estimation through structured cost analysis and intelligent assistance.
+
+**Project Focus**
+
+- Project budget estimation
+- Cost breakdown and analysis
+- Structured project expense management
+- Exploring local AI integration
+- Building a practical software solution
+
+**Technology Stack**
+
+`Python` `AI` `Ollama` `Software Development`
+
+🔗 **Repository:** [ProjectCost AI 2.0]
+
+
 ---
 
 ## 🔧 Tech Stack
