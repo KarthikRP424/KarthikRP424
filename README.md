@@ -1,169 +1,164 @@
 # 👋 Hi, I'm Karthik RP
 
-### 🎓 ECE Student | Aspiring Agentic AI Engineer | Python Developer
+### 🚀 Final-Year ECE Student | Aspiring Software & IT Engineer
 
-\<p align="left">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=KarthikRP424&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=KarthikRP424\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/KarthikRP424?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/KarthikRP424?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
-\</p>
-
----
-
-## 🚀 About Me
-
-I'm an Electronics & Communication Engineering student passionate about **Python, Artificial Intelligence, and building practical software solutions**.
-
-I'm working towards becoming an **Agentic AI Engineer**, with a focus on understanding how intelligent systems work, building useful applications, and solving real-world problems through technology.
-
-- 🐍 Building projects with Python
-- 🤖 Exploring Agentic AI and local LLM applications
-- 🧠 Strengthening Data Structures & Algorithms
-- 📊 Learning Machine Learning fundamentals
-- 🗄️ Practicing SQL and database concepts
-- 🌐 Exploring IoT, ESP32 and Embedded Systems
-- 🔧 Using Git and GitHub to manage my development journey
-- 🎯 Focused on continuous learning and building industry-relevant skills
-
-> **My philosophy:** Don't just learn technology. Understand it, build with it, and use it to solve real problems.
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=KarthikRP424&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 👨‍💻 About Me
 
-| Category         | Technologies                                            |
-| ---------------- | ------------------------------------------------------- |
-| Programming      | Python, C                                               |
-| AI & Agentic AI  | Agent Workflows, Ollama, Local LLMs, Prompt Engineering |
-| Machine Learning | ML Fundamentals, NumPy, Pandas                          |
-| Computer Science | DSA Fundamentals, OOP, Problem Solving                  |
-| Database         | SQL                                                     |
-| IoT & Embedded   | ESP32, ESP32-CAM, Arduino, Sensors                      |
-| Developer Tools  | VS Code, Git, GitHub                                    |
-| Operating System | Linux / Ubuntu                                          |
+I'm a final-year **Electronics & Communication Engineering (ECE)** student focused on building my career in **Software and IT**.
+
+* 🐍 Learning and building with **Python**
+* 🗄️ Practicing **SQL**
+* 🧠 Developing my **DSA & problem-solving** skills
+* 💻 Learning **Object-Oriented Programming**
+* 🤖 Exploring **AI & Machine Learning**
+* 🌐 Building projects using **IoT, ESP32 and Embedded Systems**
+* 🔧 Using **Git & GitHub** for project development
+* 🎯 Currently preparing for **software/IT placements**
+
+> My goal is simple: **learn consistently, build real projects, and become job-ready.**
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Currently Working On
 
-### 🤖 AptitudeMind — Adaptive Agentic AI Mentor
+### 🌊 IoT-Based Human Drowning Detection & Emergency Alert System
 
-An AI-powered aptitude learning project designed to help students practice placement questions through an adaptive learning workflow.
+An IoT-based safety system designed to detect possible drowning situations and trigger an emergency alert.
 
-**Key features:**
+**Technologies:**
 
-- Agent-based decision-making
-- Question retrieval and AI-powered generation
-- Local LLM integration using Ollama
-- Question validation and deterministic answer calculation
-- Learner progress tracking
-- Adaptive difficulty based on performance
+ESP32 ESP32-CAM Sensors IoT Arduino Embedded Systems
 
-**Tech Stack:** `Python` `Agentic AI` `Ollama` `Llama 3.2` `Pytest`
+---
 
-🔗 [View Repository](https://github.com/KarthikRP424/AptitudeMind)
+## 🛠️ Tech Stack
 
-### 🌊 JEEVA GANGA — Human Drowning Detection & Emergency Alert System
+| Category            | Technologies                      |
+| ------------------- | --------------------------------- |
+| 💻 Programming      | Python, C                         |
+| 🗄️ Database        | SQL                               |
+| 🧠 Computer Science | DSA Basics, OOP                   |
+| 🤖 AI / ML          | Machine Learning Basics           |
+| 🌐 IoT              | ESP32, ESP32-CAM, Arduino         |
+| 🔧 Tools            | VS Code, Git, GitHub, Arduino IDE |
+| 🖥️ OS              | Linux / Ubuntu                    |
+| 📚 Learning         | Python, SQL, DSA, AI/ML           |
 
-An IoT-based safety project designed to detect potential drowning situations and trigger emergency alerts using sensor-based monitoring and camera-based observation.
+---
 
-**Project focus:**
+## 📌 Featured Projects
 
-- Human activity and emergency monitoring
-- ESP32-CAM-based visual monitoring
-- PIR sensor integration
-- Ultrasonic water-level/distance monitoring
-- Emergency alert mechanism
+### 🌊 IoT-Based Human Drowning Detection System
 
-**Tech Stack:** `ESP32` `ESP32-CAM` `ESP8266` `IoT` `Sensors` `Arduino`
+An IoT safety project designed to detect drowning situations and provide emergency alerts.
 
-🔗 [View Repository](https://github.com/KarthikRP424/ai-multimodal-water-monitoring-jeeva-ganga)
+**Focus:** IoT • Sensors • ESP32 • Embedded Systems
+
+---
+
+---
+
+### 🏫 School Monitoring & Reporting System
+
+A software project concept focused on simplifying school monitoring and reporting through a centralized system.
+
+**Focus:** Software Development • Database • Automation
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=KarthikRP424&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KarthikRP424\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KarthikRP424&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KarthikRP424\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
-
-## 🔥 Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=KarthikRP424&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=KarthikRP424\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=KarthikRP424&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=KarthikRP424\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KarthikRP424&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarthikRP424&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
 ---
 
-## 📚 Currently Learning
+## 🔥 GitHub Streak
 
-```text
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=KarthikRP424&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KarthikRP424&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🧠 Currently Learning
+
 Python
- ├── Core Fundamentals
- ├── Functions & OOP
- ├── Modules & Packages
+ ├── Fundamentals
+ ├── Functions
+ ├── OOP
  └── Problem Solving
 
-Agentic AI
- ├── LLM Fundamentals
- ├── Prompt Engineering
- ├── Agent Workflows
- ├── Tool Calling
- ├── Memory & Retrieval
- └── Local LLM Applications
-
-Data Structures & Algorithms
- ├── Arrays & Strings
- ├── Searching & Sorting
+DSA
+ ├── Arrays
+ ├── Strings
+ ├── Searching
+ ├── Sorting
  └── Basic Algorithms
 
-Machine Learning
- ├── ML Fundamentals
- ├── NumPy
- └── Pandas
-
 SQL
- ├── SELECT & WHERE
+ ├── SELECT
+ ├── WHERE
  ├── JOIN
  ├── GROUP BY
  └── Aggregate Functions
-```
+
+AI / ML
+ ├── Machine Learning Fundamentals
+ ├── NumPy
+ └── Pandas
+
 
 ---
 
-## 🎯 2027 Goals
+## 🎯 2026 Goals
 
-- [ ] Strengthen Python and problem-solving skills
-- [ ] Build practical Agentic AI applications
-- [ ] Understand LLMs, tools, memory and RAG
-- [ ] Improve DSA and SQL fundamentals
-- [ ] Complete Machine Learning fundamentals
-- [ ] Build and document industry-oriented projects
-- [ ] Contribute consistently to GitHub
-- [ ] Improve technical communication and English
-- [ ] Secure an opportunity in the software / AI industry
-
----
-
-## 💡 My Development Philosophy
-
-I believe becoming a good engineer is about more than collecting certificates or learning frameworks.
-
-It's about understanding concepts, writing code, debugging problems, building projects and improving every day.
-
-```text
-Learn → Understand → Build → Test → Improve → Share
-                         🔁
-```
+* [ ] Become strong in Python
+* [ ] Improve DSA problem solving
+* [ ] Master SQL fundamentals
+* [ ] Build strong software projects
+* [ ] Improve English communication
+* [ ] Complete AI/ML fundamentals
+* [ ] Contribute consistently on GitHub
+* [ ] Secure a good software/IT opportunity
 
 ---
 
-## 🤝 Let's Connect
+## 📚 My Coding Journey
 
-\<p align="left">   \<a href="[https://github.com/KarthikRP424](https://github.com/KarthikRP424)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:karthukarthik242\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://www.linkedin.com/in/karthika-rp-5ba372326/](https://www.linkedin.com/in/karthika-rp-5ba372326/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
+I believe in **small progress every day**.
+
+Learn → Practice → Build → Push → Improve → Repeat 🔁
+
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! 🚀\</b>\<br/>
-&#x20; \<i>Learning every day. Building with purpose. Growing as an engineer.\</i>
-\</p>
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/KarthikRP424">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:karthukarthik242@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/karthika-rp-5ba372326/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
