@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Karthik RP
+# 👋 Hi, I'm Karthik 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Aspiring+Agentic+AI+Engineer;Python+Developer;Building+Practical+AI+Projects;Always+Learning+and+Building" alt="Typing SVG" />
